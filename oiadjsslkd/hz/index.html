@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>MiniFlix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loginScreen">
+  <h1>MiniFlix 🎬</h1>
+  <input type="text" id="username" placeholder="Podaj nick">
+  <button onclick="login()">Zaloguj</button>
+</div>
+
+<div id="app" style="display:none;">
+
+  <nav>
+    <h2>MiniFlix</h2>
+    <div>
+      <span id="userDisplay"></span>
+      <button onclick="logout()">Wyloguj</button>
+    </div>
+  </nav>
+
+  <input type="text" id="search" placeholder="Szukaj filmu...">
+
+  <div id="filters">
+    <button onclick="filterGenre('all')">Wszystkie</button>
+    <button onclick="filterGenre('akcja')">Akcja</button>
+    <button onclick="filterGenre('sci-fi')">Sci-Fi</button>
+    <button onclick="filterGenre('komedia')">Komedia</button>
+  </div>
+
+  <div id="movies"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
